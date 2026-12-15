@@ -1,0 +1,1509 @@
+@import url("https://fonts.googleapis.com/css2?family=Rye&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Ovo&family=Rye&display=swap");
+.container {
+  margin: auto;
+  background-color: beige;
+}
+
+header {
+  background-color: #BCCC89;
+}
+header nav {
+  padding: 10px 20px 10px 20px;
+}
+header nav div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+header nav div .logo img[alt="logo book"] {
+  height: 80px;
+}
+header nav div .logoWords {
+  padding-top: 5px;
+  display: block;
+  line-height: 0px;
+  font-size: 20px;
+}
+header nav div .logoWords p {
+  font-family: "Rye", serif;
+}
+header nav .navLinks h3 a {
+  font-family: "Ovo", serif;
+  font-size: 24px;
+  padding: 0px 30px;
+  color: black;
+  text-decoration: none;
+}
+header nav .loginLink {
+  padding-left: 50px;
+}
+header nav .loginLink h3 a {
+  font-family: "Ovo", serif;
+  font-size: 24px;
+  padding: 5px 20px;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+@media only screen and (max-width: 750px) {
+  header nav div {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: start;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+  }
+  header nav div .logo {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    margin: 0px auto;
+  }
+  header nav div .navLinks h3 {
+    margin: 10px;
+  }
+  header nav div .navLinks h3 a {
+    font-size: 22px;
+    padding: 0px 0px;
+  }
+  header nav div .loginLink {
+    padding-left: 0px;
+  }
+  header nav div .loginLink h3 a {
+    font-size: 20px;
+  }
+}
+.banner-container {
+  background-color: #BCCC89;
+  position: relative;
+  max-width: 950px;
+  height: 400px;
+  margin: 50px auto;
+  overflow: hidden;
+}
+.banner-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+.banner-container .img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(37, 37, 36, 0.363);
+  z-index: 2;
+}
+.banner-container .text-overlay {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  margin: 50px 90px 0px 40px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.banner-container .text-overlay p {
+  position: relative;
+  z-index: 3;
+  color: #000000;
+  font-family: sans-serif;
+  max-width: 250px;
+  padding: 20px;
+  background-color: rgba(188, 204, 137, 0.8);
+}
+.banner-container .text-overlay h3 {
+  position: relative;
+  z-index: 4;
+  font-size: 24px;
+  letter-spacing: 1px;
+  font-family: "Ovo", serif;
+  -webkit-box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+          box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+}
+.banner-container .text-overlay h3 a {
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.featured {
+  margin: 100px auto 0px auto;
+  max-width: 980px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.featured .newRelease,
+.featured .bookOfWeek {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  background-color: #BCCC89;
+  padding: 10px 110px;
+}
+.featured .newRelease h3,
+.featured .bookOfWeek h3 {
+  font-family: "Ovo", serif;
+  font-size: 26px;
+}
+.featured .newRelease a,
+.featured .bookOfWeek a {
+  -webkit-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+          box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  font-size: 20px;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.featured img {
+  -webkit-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+          box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+  width: 200px;
+  height: 300px;
+}
+
+.seasonalSection .seasonButton h3 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin-top: 50px;
+}
+.seasonalSection .seasonButton h3 a {
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.seasonalSection .seasonTitle {
+  max-width: 890px;
+  margin: 100px auto 0 auto;
+}
+.seasonalSection .seasonTitle h3 {
+  font-family: "Ovo", serif;
+  font-size: 26px;
+  text-decoration: underline;
+}
+.seasonalSection .seasonFavs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px 10px;
+  justify-items: center;
+  margin: 0px auto;
+  max-width: 920px;
+}
+.seasonalSection .seasonFavs .seasonBooks {
+  margin: 0;
+}
+.seasonalSection .seasonFavs img {
+  width: 120px;
+  border-radius: 15px;
+  -webkit-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+          box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+@media only screen and (max-width: 1000px) {
+  .banner-container .text-overlay p {
+    max-width: 250px;
+  }
+  .banner-container .text-overlay h3 {
+    position: relative;
+    z-index: 4;
+    font-size: 24px;
+    letter-spacing: 1px;
+    font-family: "Ovo", serif;
+    -webkit-box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+  }
+  .banner-container .text-overlay h3 a {
+    color: #fdfdfd;
+    padding: 5px 20px;
+    background-color: #671010;
+    text-decoration: none;
+    border-radius: 10px;
+  }
+  .featured .newRelease,
+  .featured .bookOfWeek {
+    padding: 10px 80px;
+    margin-bottom: 50px;
+  }
+  .featured .newRelease h3,
+  .featured .bookOfWeek h3 {
+    font-size: 26px;
+  }
+  .seasonTitle {
+    padding-left: 25px;
+  }
+}
+@media only screen and (max-width: 750px) {
+  .banner-container .text-overlay {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 30px auto;
+  }
+  .banner-container .text-overlay p {
+    max-width: 300px;
+    padding: 30px;
+  }
+  .banner-container .text-overlay h3 {
+    font-size: 20px;
+  }
+  .featured {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
+  }
+  .featured .newRelease,
+  .featured .bookOfWeek {
+    margin-bottom: 50px;
+  }
+  .featured .newRelease h3,
+  .featured .bookOfWeek h3 {
+    font-family: "Ovo", serif;
+    font-size: 20px;
+  }
+  .seasonalSection .seasonTitle {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    margin: 30px 0px 10px 0px;
+  }
+  .seasonalSection .seasonFavs {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 20px 0px;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+}
+.bookListing {
+  margin: auto 10%;
+  display: grid;
+  grid-template-columns: auto 180px 250px 650px auto;
+  padding: 50px 0px 50px 0px;
+  border-bottom: #671010 solid 2px;
+}
+.bookListing .bookimage {
+  grid-column: 2/2;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.bookListing .bookDetails {
+  grid-column: 3/3;
+  -ms-flex-line-pack: center;
+      align-content: center;
+  font-family: "Ovo", serif;
+}
+.bookListing .bookDetails .title {
+  font-size: 20px;
+  font-weight: 800;
+  padding-bottom: 5px;
+}
+.bookListing .bookDetails .authorName {
+  padding-bottom: 10px;
+}
+.bookListing .bookDetails .price {
+  font-size: 20px;
+  font-weight: 600;
+  color: #671010;
+  padding-bottom: 10px;
+}
+.bookListing .summarySection {
+  grid-column: 4/4;
+  -ms-flex-line-pack: center;
+      align-content: center;
+}
+.bookListing .summarySection .readMoreBtn button {
+  font-family: "Ovo", serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 10px 0px;
+  background-color: beige;
+  color: #671010;
+  border: none;
+}
+
+@media only screen and (max-width: 1250px) {
+  .bookListing {
+    grid-template-columns: auto 180px 200px 470px auto;
+  }
+}
+@media only screen and (max-width: 1050px) {
+  .bookListing {
+    grid-template-columns: auto auto auto auto auto;
+  }
+  .bookListing .bookimage {
+    margin-bottom: 30px;
+  }
+  .bookListing .bookDetails {
+    grid-column: 3/span 4;
+    padding-left: 40px;
+  }
+  .bookListing .summarySection {
+    grid-column: 2/span 4;
+  }
+}
+#contactContent {
+  max-width: 900px;
+  margin: 50px auto 70px auto;
+}
+#contactContent .contentheader {
+  padding: 10px 50px 50px 0px;
+}
+#contactContent .contentheader h1 {
+  font-family: "Ovo", serif;
+  font-size: 42px;
+}
+#contactContent .contentheader p {
+  font-size: 20px;
+}
+#contactContent form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #BCCC89;
+  padding: 10px 10px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+#contactContent form .name {
+  margin: 30px 20px;
+}
+#contactContent form .name input {
+  font-size: 18px;
+  padding: 5px 10px;
+  width: 90%;
+}
+#contactContent form .email {
+  margin: 30px 20px;
+  grid-column: span 2;
+}
+#contactContent form .email input {
+  font-size: 18px;
+  padding: 5px 10px;
+  width: 90%;
+}
+#contactContent form .contactReason {
+  margin: 0px 20px;
+  grid-column: span 2;
+  width: 100%;
+}
+#contactContent form .contactReason h4 {
+  font-size: 20px;
+  font-family: "Ovo", serif;
+}
+#contactContent form .contactReason label {
+  font-size: 18px;
+}
+#contactContent form .contactReason label input {
+  margin-bottom: 20px;
+}
+#contactContent form .comments {
+  margin: 30px 20px;
+  grid-column: span 2;
+}
+#contactContent form .comments textarea {
+  width: 90%;
+}
+#contactContent form .contactButtons {
+  margin: 30px auto;
+  grid-column: span 2;
+}
+#contactContent form .contactButtons input {
+  margin: 0px 10px;
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+#contactContent form .submissionMessage {
+  margin: 5px auto;
+  grid-column: span 2;
+  font-size: 20px;
+}
+#contactContent form .submissionMessage p {
+  background-color: beige;
+  padding: 8px;
+  border: 2px solid #671010;
+  text-align: center;
+}
+
+@media only screen and (max-width: 700px) {
+  #contactContent .first,
+  #contactContent .last {
+    grid-column: span 2;
+  }
+  #contactContent .first input,
+  #contactContent .last input {
+    font-size: 18px;
+    padding: 5px 10px;
+    width: 100%;
+  }
+  #contactContent .contentheader {
+    padding: 10px 30px 50px 30px;
+  }
+  #contactContent .contentheader h1 {
+    font-family: "Ovo", serif;
+    font-size: 42px;
+  }
+  #contactContent .contentheader p {
+    font-size: 20px;
+  }
+}
+.adminLogin {
+  margin: 200px auto;
+  max-width: 680px;
+}
+.adminLogin .messageTables {
+  background-color: beige;
+  padding: 5px;
+  text-align: center;
+  max-width: -webkit-fit-content;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  margin: 0px auto 20px auto;
+  border: 2px solid #671010;
+  font-size: 20px;
+}
+.adminLogin h3 {
+  font-size: 30px;
+  margin: 0 0 10px 0;
+}
+.adminLogin form {
+  background-color: #BCCC89;
+  padding: 50px 50px 50px 50px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.adminLogin form .username,
+.adminLogin form .password {
+  padding: 0px 0px 40px 0px;
+  margin: 0px auto;
+}
+.adminLogin form .username input,
+.adminLogin form .password input {
+  width: 300px;
+  padding: 5px 10px;
+  font-size: 18px;
+}
+.adminLogin form .loginButton {
+  margin: 0px auto;
+}
+.adminLogin form .loginButton input {
+  margin: 0px 10px;
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.adminNav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  background-color: #25324d;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.adminNav h1 {
+  font-size: 28px;
+  color: #fdfdfd;
+  padding-right: 50px;
+}
+.adminNav .adminLinks {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.adminNav .adminLinks h3 {
+  padding: 0px 20px;
+}
+.adminNav .adminLinks h3 a {
+  color: #fdfdfd;
+  text-decoration: none;
+}
+
+.messageBookForm {
+  margin: 50px auto 0px auto;
+  text-align: center;
+  font-size: 30px;
+}
+
+.insertTabLinks {
+  max-width: 990px;
+  margin: 70px auto 0px auto;
+  padding: 10px;
+}
+.insertTabLinks .booksTab,
+.insertTabLinks .authorsTab {
+  padding: 10px 20px 20px 20px;
+  background-color: #BCCC89;
+  color: #000000;
+  font-size: 22px;
+}
+
+.insertForm {
+  background-color: #BCCC89;
+  max-width: 950px;
+  margin: 0px auto 100px auto;
+  padding: 20px 20px 20px 20px;
+}
+.insertForm .formInsertLayout {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  row-gap: 1.5rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.insertForm .formInsertLayout label {
+  display: inline-block;
+  width: 125px;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  text-align: right;
+  padding-right: 10px;
+}
+.insertForm .formInsertLayout .ISBN {
+  grid-column: 1/span 2;
+}
+.insertForm .formInsertLayout .title {
+  grid-column: 3/span 4;
+}
+.insertForm .formInsertLayout .price,
+.insertForm .formInsertLayout .genre,
+.insertForm .formInsertLayout .publish_date {
+  grid-column: span 2;
+}
+.insertForm .formInsertLayout .summary {
+  grid-column: 1/-1;
+}
+.insertForm .formInsertLayout .summary label {
+  vertical-align: top;
+}
+.insertForm .formInsertLayout .summary textarea {
+  vertical-align: top;
+  width: 600px;
+  height: 100px;
+}
+.insertForm .formInsertLayout .season_favorite,
+.insertForm .formInsertLayout .book_of_the_week {
+  grid-column: span 3;
+}
+.insertForm .formInsertLayout .author_ID,
+.insertForm .formInsertLayout .image_file_name {
+  grid-column: span 3;
+}
+.insertForm .formInsertLayout .addBookBtn {
+  grid-column: 1/span 6;
+  margin: 10px auto;
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.insertForm .uploadImageForm {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 1.5rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: -webkit-fit-content;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  margin: 30px auto 10px;
+  padding: 20px;
+  background-color: beige;
+  border: 2px solid #25324d;
+}
+.insertForm .uploadImageForm .chooseFile input[type=file]::-webkit-file-upload-button {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.insertForm .uploadImageForm .chooseFile input[type=file]::file-selector-button {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.insertForm .uploadImageForm .uploadImageBtn input {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+@media only screen and (max-width: 1000px) {
+  .insertForm .formInsertLayout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 1 rem;
+  }
+  .insertForm .formInsertLayout label {
+    width: 110px;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+  }
+  .insertForm .formInsertLayout .ISBN,
+  .insertForm .formInsertLayout .price,
+  .insertForm .formInsertLayout .publish_date,
+  .insertForm .formInsertLayout .season_favorite,
+  .insertForm .formInsertLayout .author_ID {
+    grid-column: 1;
+  }
+  .insertForm .formInsertLayout .title,
+  .insertForm .formInsertLayout .genre {
+    grid-column: 2;
+  }
+  .insertForm .formInsertLayout .summary {
+    grid-column: 1/-1;
+  }
+  .insertForm .formInsertLayout .summary textarea {
+    width: 400px;
+    height: 100px;
+  }
+  .insertForm .formInsertLayout .book_of_the_week,
+  .insertForm .formInsertLayout .image_file_name {
+    grid-column: 2;
+  }
+  .insertForm .formInsertLayout .book_of_the_week label,
+  .insertForm .formInsertLayout .image_file_name label {
+    width: 140px;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+  }
+  .insertForm .formInsertLayout .addBookBtn {
+    grid-column: 1/span 2;
+    width: 200px;
+    margin: 10px auto;
+  }
+}
+@media only screen and (max-width: 650px) {
+  .adminNav {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+    padding-left: 20px;
+  }
+  .adminNav h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  .adminNav .adminLinks {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .adminNav .adminLinks h3 {
+    padding: 0px;
+    margin: 5px;
+  }
+  .insertForm .formInsertLayout {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+  }
+  .insertForm .formInsertLayout label {
+    width: 140px;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    text-align: center;
+  }
+  .insertForm .formInsertLayout .summary textarea {
+    width: 300px;
+    height: 100px;
+  }
+  .insertForm .formInsertLayout .addBookBtn {
+    width: 200px;
+    margin: 10px auto;
+  }
+}
+@media only screen and (max-width: 370px) {
+  .insertForm .formInsertLayout {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+  }
+  .insertForm .formInsertLayout label {
+    width: 140px;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    text-align: left;
+  }
+  .insertForm .formInsertLayout .summary textarea {
+    width: 250px;
+    height: 100px;
+  }
+}
+.authorForm {
+  padding: 0px 20px 20px 20px;
+}
+.authorForm .formLayout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 1.5rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.authorForm .formLayout label {
+  display: inline-block;
+  width: 100px;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  text-align: right;
+  padding-right: 10px;
+}
+.authorForm .formLayout .author_name {
+  grid-column: 1;
+}
+.authorForm .formLayout .biography {
+  grid-column: 2/span 3;
+}
+.authorForm .formLayout .biography textarea {
+  vertical-align: middle;
+  width: 300px;
+  height: 100px;
+  margin-top: 60px;
+}
+.authorForm .formLayout .addAuthorBtn {
+  grid-column: 1/span 3;
+  margin: 10px auto;
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+@media only screen and (max-width: 900px) {
+  .authorForm .formLayout {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    row-gap: 1.5rem;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+  }
+  .authorForm .formLayout label {
+    display: inline-block;
+    width: 100px;
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+    text-align: right;
+    padding-right: 10px;
+  }
+  .authorForm .formLayout .author_name {
+    grid-column: 1/span 3;
+  }
+  .authorForm .formLayout .biography {
+    grid-column: 1/span 3;
+  }
+  .authorForm .formLayout .biography label {
+    vertical-align: center;
+  }
+  .authorForm .formLayout .biography textarea {
+    vertical-align: middle;
+    width: 400px;
+    height: 100px;
+    margin-top: 0px;
+  }
+  .authorForm .formLayout .addAuthorBtn {
+    grid-column: 1/span 3;
+    margin: 10px auto;
+    border: none;
+    color: #fdfdfd;
+    padding: 5px 20px;
+    background-color: #671010;
+    text-decoration: none;
+    border-radius: 10px;
+  }
+}
+@media only screen and (max-width: 700px) {
+  .authorForm .formLayout {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    row-gap: 1.5rem;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+  }
+  .authorForm .formLayout label {
+    display: inline-block;
+    width: 100px;
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+    text-align: left;
+    padding-right: 10px;
+  }
+  .authorForm .formLayout .author_name {
+    grid-column: 1/span 3;
+  }
+  .authorForm .formLayout .biography {
+    grid-column: 1/span 3;
+  }
+  .authorForm .formLayout .biography label {
+    vertical-align: center;
+  }
+  .authorForm .formLayout .biography textarea {
+    vertical-align: middle;
+    width: 300px;
+    height: 100px;
+    margin-top: 0px;
+  }
+  .authorForm .formLayout .addAuthorBtn {
+    grid-column: 1/span 3;
+    margin: 10px auto;
+    border: none;
+    color: #fdfdfd;
+    padding: 5px 20px;
+    background-color: #671010;
+    text-decoration: none;
+    border-radius: 10px;
+  }
+}
+.confirmationstmt {
+  background-color: #BCCC89;
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  border: 2px solid #671010;
+}
+.confirmationstmt h4,
+.confirmationstmt h3 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+.confirmationstmt .btn {
+  text-align: center;
+  margin-top: 30px;
+}
+.confirmationstmt .btn a {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.tableContainer {
+  overflow: auto;
+  background-color: beige;
+  margin: auto;
+}
+
+.viewTabLinksAuthors {
+  max-width: 1600px;
+  margin: 100px auto 0px auto;
+  padding: 10px;
+}
+.viewTabLinksAuthors .booksTab,
+.viewTabLinksAuthors .authorsTab {
+  padding: 10px 20px 20px 20px;
+  background-color: #BCCC89;
+  color: #000000;
+  font-size: 22px;
+}
+
+.viewTabLinksBooks {
+  max-width: 100%;
+  margin: 100px auto 0px auto;
+  padding: 10px;
+}
+.viewTabLinksBooks .booksTab,
+.viewTabLinksBooks .authorsTab {
+  padding: 10px 20px 20px 20px;
+  background-color: #BCCC89;
+  color: #000000;
+  font-size: 22px;
+}
+
+.viewAuthorTable {
+  background-color: #BCCC89;
+  max-width: 1600px;
+  margin: 0px auto 100px auto;
+  padding: 20px 20px 20px 20px;
+}
+.viewAuthorTable .messageTables {
+  background-color: beige;
+  padding: 5px;
+  text-align: center;
+  max-width: -webkit-fit-content;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  margin: 20px auto;
+  border: 2px solid #671010;
+}
+.viewAuthorTable .biography {
+  max-height: 150px;
+  overflow: auto;
+  font-size: 15px;
+  padding: 2px;
+}
+.viewAuthorTable table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 2px solid #25324d;
+  table-layout: fixed;
+  width: 100%;
+}
+.viewAuthorTable thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+.viewAuthorTable tbody td,
+.viewAuthorTable th {
+  background: beige;
+  padding: 10px;
+  border: 1px solid #25324d;
+}
+.viewAuthorTable .actions {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 0.75rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.viewAuthorTable .actions .updateBtn {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.viewAuthorTable .actions .deleteBtn {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+@media only screen and (max-width: 1000px) {
+  .viewAuthorTable table {
+    table-layout: auto;
+  }
+}
+@media only screen and (max-width: 750px) {
+  .viewAuthorTable table,
+  .viewAuthorTable thead,
+  .viewAuthorTable tbody,
+  .viewAuthorTable tr,
+  .viewAuthorTable th,
+  .viewAuthorTable td {
+    display: block;
+  }
+  .viewAuthorTable thead {
+    display: none;
+  }
+  .viewAuthorTable tr {
+    -webkit-margin-after: 1.5rem;
+            margin-block-end: 1.5rem;
+    border: 2px solid #25324d;
+  }
+  .viewAuthorTable tbody td {
+    z-index: 2;
+    background-color: beige;
+    padding: 7px;
+    border: 1px solid #25324d;
+  }
+  .viewAuthorTable .actions {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    gap: 0.75rem;
+  }
+  .viewAuthorTable .authorTable {
+    border: none;
+    --label-1: "Author_ID";
+    --label-2: "Authors Name";
+    --label-3: "Biography";
+    --label-4: "date_inserted";
+    --label-5: "date_updated";
+  }
+  .viewAuthorTable td:nth-child(1)::before {
+    content: var(--label-1) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewAuthorTable td:nth-child(2)::before {
+    content: var(--label-2) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewAuthorTable td:nth-child(3)::before {
+    content: var(--label-3) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewAuthorTable td:nth-child(4)::before {
+    content: var(--label-4) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewAuthorTable td:nth-child(5)::before {
+    content: var(--label-5) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewAuthorTable .actions {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .viewAuthorTable .actions .actionBtn {
+    padding: 0px 10px;
+  }
+}
+
+.viewBooksTable {
+  background-color: #BCCC89;
+  max-width: 100%;
+  margin: 0px auto 100px auto;
+  padding: 20px 20px 20px 20px;
+  overflow: auto;
+}
+.viewBooksTable .messageTables {
+  background-color: beige;
+  padding: 5px;
+  text-align: center;
+  max-width: -webkit-fit-content;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  margin: 20px auto;
+  border: 2px solid #671010;
+}
+.viewBooksTable .Summary {
+  max-height: 150px;
+  overflow: auto;
+  font-size: 15px;
+  padding: 2px;
+  min-width: 200px;
+}
+.viewBooksTable table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 2px solid #25324d;
+  table-layout: auto;
+  width: 100%;
+}
+.viewBooksTable thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+.viewBooksTable tbody td,
+.viewBooksTable th {
+  background: beige;
+  padding: 10px;
+  border: 1px solid #25324d;
+}
+.viewBooksTable .actions {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 0.75rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.viewBooksTable .actions .updateBtn {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.viewBooksTable .actions .deleteBtn {
+  border: none;
+  color: #fdfdfd;
+  padding: 5px 20px;
+  background-color: #671010;
+  text-decoration: none;
+  border-radius: 10px;
+}
+@media only screen and (max-width: 1000px) {
+  .viewBooksTable table {
+    table-layout: auto;
+  }
+}
+@media only screen and (max-width: 750px) {
+  .viewBooksTable table,
+  .viewBooksTable thead,
+  .viewBooksTable tbody,
+  .viewBooksTable tr,
+  .viewBooksTable th,
+  .viewBooksTable td {
+    display: block;
+  }
+  .viewBooksTable thead {
+    display: none;
+  }
+  .viewBooksTable tr {
+    -webkit-margin-after: 1.5rem;
+            margin-block-end: 1.5rem;
+    border: 2px solid #25324d;
+  }
+  .viewBooksTable tbody td {
+    z-index: 2;
+    background-color: beige;
+    padding: 7px;
+    border: 1px solid #25324d;
+  }
+  .viewBooksTable .booksTable {
+    border: none;
+    --label-1: "ISBN";
+    --label-2: "Title";
+    --label-3: "Price";
+    --label-4: "Genre";
+    --label-5: "Publish_Date";
+    --label-6: "Summary";
+    --label-7: "Author_ID";
+    --label-8: "Season_Favorite";
+    --label-9: "Book_of_the_Week";
+    --label-10: "Image_File_Name";
+    --label-11: "date_inserted";
+    --label-12: "date_updated";
+  }
+  .viewBooksTable td:nth-child(1)::before {
+    content: var(--label-1) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(2)::before {
+    content: var(--label-2) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(3)::before {
+    content: var(--label-3) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(4)::before {
+    content: var(--label-4) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(5)::before {
+    content: var(--label-5) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(6)::before {
+    content: var(--label-6) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(7)::before {
+    content: var(--label-7) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(8)::before {
+    content: var(--label-8) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(9)::before {
+    content: var(--label-9) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+    width: 145px;
+  }
+  .viewBooksTable td:nth-child(10)::before {
+    content: var(--label-10) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+    width: 140px;
+  }
+  .viewBooksTable td:nth-child(11)::before {
+    content: var(--label-11) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable td:nth-child(12)::before {
+    content: var(--label-12) ": ";
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+  }
+  .viewBooksTable .actions {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    gap: 0.75rem;
+  }
+}
+
+footer {
+  background-color: #BCCC89;
+  padding: 10px 20px 10px 20px;
+}
+footer div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+footer div .logo img[alt="logo book"] {
+  height: 80px;
+}
+footer div .logoWords {
+  padding-top: 5px;
+  display: block;
+  line-height: 0px;
+  font-size: 20px;
+}
+footer div .logoWords p {
+  font-family: "Rye", serif;
+}
+footer div .footerlinks {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+footer div .footerlinks h3 {
+  margin: 20px 20px 0px 20px;
+}
+footer div .footerlinks h3 a {
+  font-size: 18px;
+  font-family: "Ovo", serif;
+  color: black;
+  text-decoration: none;
+}
+footer div .socialMedia img {
+  padding: 0px 20px;
+}
+
+@media only screen and (max-width: 750px) {
+  footer div {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -ms-flex-pack: distribute;
+        justify-content: space-around;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+  footer div .logo {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+  }
+  footer div .logo img[alt="logo book"] {
+    height: 80px;
+  }
+  footer div .logo .logoWords {
+    padding-top: 5px;
+    display: block;
+    line-height: 0px;
+    font-size: 20px;
+  }
+  footer div .logo .logoWords p {
+    font-family: "Rye", serif;
+  }
+  footer div .footerlinks div {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+  }
+  footer div .footerlinks div h3 {
+    margin: 20px 20px 0px 20px;
+  }
+  footer div .footerlinks div h3 a {
+    font-size: 18px;
+    font-family: "Ovo", serif;
+    color: black;
+    text-decoration: none;
+  }
+  footer div .socialMedia {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+  }
+  footer div .socialMedia img {
+    padding: 0px 20px;
+  }
+}/*# sourceMappingURL=style.css.map */

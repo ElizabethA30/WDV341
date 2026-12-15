@@ -1,0 +1,1611 @@
+@import url('https://fonts.googleapis.com/css2?family=Rye&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ovo&family=Rye&display=swap');
+
+@mixin buttonStyle {
+    color: #fdfdfd;
+    padding: 5px 20px;
+    background-color: $secondaryColor;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+$headerFont: "Rye", serif;
+$subtitleFont: "Ovo", serif;
+
+$primaryColor: #BCCC89;
+$secondaryColor: #671010;
+
+// navbar start
+.container {
+    margin: auto;
+    background-color: beige;
+}
+
+header {
+    background-color: $primaryColor;
+
+    nav {
+
+        padding: 10px 20px 10px 20px;
+
+        div {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+
+            .logo img[alt="logo book"] {
+                height: 80px;
+            }
+
+            .logoWords {
+                padding-top: 5px;
+                display: block;
+                line-height: 0px;
+                font-size: 20px;
+
+                p {
+                    font-family: $headerFont;
+                }
+            }
+        }
+
+        .navLinks {
+
+            h3 a {
+                font-family: $subtitleFont;
+                font-size: 24px;
+                padding: 0px 30px;
+                color: black;
+                text-decoration: none;
+
+
+            }
+
+        }
+
+        .loginLink {
+            padding-left: 50px;
+
+            h3 a {
+                font-family: $subtitleFont;
+                font-size: 24px;
+                padding: 5px 20px;
+                @include buttonStyle();
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 750px) {
+    header nav div {
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        .logo {
+            flex-direction: row;
+            margin: 0px auto;
+        }
+
+        .navLinks {
+            h3 {
+                margin: 10px;
+
+                a {
+                    font-size: 22px;
+                    padding: 0px 0px;
+                }
+            }
+        }
+
+        .loginLink {
+            padding-left: 0px;
+
+            h3 a {
+                font-size: 20px;
+            }
+        }
+    }
+}
+
+// navbar end
+
+//home content start
+.banner-container {
+    background-color: $primaryColor;
+    position: relative;
+    max-width: 950px;
+    height: 400px;
+    margin: 50px auto;
+    overflow: hidden;
+
+    img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+
+    }
+
+    .img-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(37, 37, 36, 0.363);
+        z-index: 2;
+    }
+
+    .text-overlay {
+        display: flex;
+        justify-content: space-around;
+        margin: 50px 90px 0px 40px;
+        align-items: center;
+
+        p {
+            position: relative;
+            z-index: 3;
+            color: #000000;
+            font-family: sans-serif;
+            max-width: 250px;
+            padding: 20px;
+            background-color: #bccc89cc;
+
+        }
+
+        h3 {
+            position: relative;
+            z-index: 4;
+            font-size: 24px;
+            letter-spacing: 1px;
+            font-family: $subtitleFont;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+
+            a {
+                @include buttonStyle();
+            }
+
+
+        }
+
+
+    }
+}
+
+.featured {
+    margin: 100px auto 0px auto;
+    max-width: 980px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    .newRelease,
+    .bookOfWeek {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: $primaryColor;
+        padding: 10px 110px;
+
+        h3 {
+            font-family: $subtitleFont;
+            font-size: 26px;
+        }
+
+        a {
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+            font-size: 20px;
+            @include buttonStyle();
+        }
+    }
+
+    img {
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        border-radius: 15px;
+        width: 200px;
+        height: 300px;
+    }
+}
+
+.seasonalSection {
+    .seasonButton h3 {
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+
+        a {
+
+            @include buttonStyle();
+        }
+    }
+
+    .seasonTitle {
+        max-width: 890px;
+        margin: 100px auto 0 auto;
+
+        h3 {
+            font-family: $subtitleFont;
+            font-size: 26px;
+            text-decoration: underline;
+        }
+    }
+
+
+    .seasonFavs {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr); // Creates 2 equal columns
+        gap: 20px 10px;
+        justify-items: center;
+        margin: 0px auto;
+        max-width: 920px;
+
+        .seasonBooks {
+            margin: 0;
+        }
+
+        img {
+            width: 120px;
+            border-radius: 15px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+    }
+
+
+}
+
+@media only screen and (max-width: 1000px) {
+    .banner-container {
+
+        .text-overlay {
+
+            p {
+                max-width: 250px;
+            }
+
+            h3 {
+                position: relative;
+                z-index: 4;
+                font-size: 24px;
+                letter-spacing: 1px;
+                font-family: $subtitleFont;
+                box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+
+                a {
+                    @include buttonStyle();
+                }
+
+
+            }
+
+
+        }
+    }
+
+    .featured {
+
+        .newRelease,
+        .bookOfWeek {
+            padding: 10px 80px;
+            margin-bottom: 50px;
+
+            h3 {
+
+                font-size: 26px;
+            }
+        }
+    }
+
+    .seasonTitle {
+        padding-left: 25px;
+
+    }
+
+
+}
+
+@media only screen and (max-width: 750px) {
+    .banner-container {
+
+
+        .text-overlay {
+            flex-direction: column;
+            margin: 30px auto;
+
+            p {
+                max-width: 300px;
+                padding: 30px;
+            }
+
+            h3 {
+                font-size: 20px;
+            }
+
+
+        }
+    }
+
+    .featured {
+        flex-direction: column;
+        justify-content: flex-start;
+
+        .newRelease,
+        .bookOfWeek {
+            margin-bottom: 50px;
+
+
+            h3 {
+                font-family: $subtitleFont;
+                font-size: 20px;
+            }
+        }
+    }
+
+
+    .seasonalSection {
+        .seasonTitle {
+            display: flex;
+            justify-content: center;
+            margin: 30px 0px 10px 0px;
+
+        }
+
+        .seasonFavs {
+            display: grid;
+            grid-template-columns: repeat(2, 200px);
+            gap: 20px 0px;
+            justify-content: center;
+
+        }
+
+    }
+}
+
+// home content end
+
+//books content start
+.bookListing {
+    margin: auto 10%;
+
+    display: grid;
+    grid-template-columns: auto 180px 250px 650px auto;
+    padding: 50px 0px 50px 0px;
+    border-bottom: $secondaryColor solid 2px;
+
+    .bookimage {
+        grid-column: 2/2;
+        align-items: center;
+    }
+
+    .bookDetails {
+        grid-column: 3/3;
+        align-content: center;
+        font-family: $subtitleFont;
+
+        .title {
+
+            font-size: 20px;
+            font-weight: 800;
+            padding-bottom: 5px;
+        }
+
+        .authorName {
+            padding-bottom: 10px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: 600;
+            color: $secondaryColor;
+            padding-bottom: 10px;
+        }
+    }
+
+    .summarySection {
+        grid-column: 4 / 4;
+        align-content: center;
+
+        .readMoreBtn {
+            button {
+                font-family: $subtitleFont;
+                font-size: 15px;
+                font-weight: 700;
+                // margin-top: 10px;
+                padding: 10px 0px;
+                background-color: beige;
+                color: $secondaryColor;
+                border: none;
+            }
+        }
+
+    }
+}
+
+@media only screen and (max-width: 1250px) {
+    .bookListing {
+        grid-template-columns: auto 180px 200px 470px auto;
+    }
+}
+
+@media only screen and (max-width: 1050px) {
+    .bookListing {
+        grid-template-columns: auto auto auto auto auto;
+
+        .bookimage {
+            margin-bottom: 30px;
+        }
+
+        .bookDetails {
+            grid-column: 3/span 4;
+            padding-left: 40px;
+        }
+
+        .summarySection {
+            grid-column: 2 / span 4;
+        }
+    }
+}
+
+//books content end
+
+//contact content start
+#contactContent {
+    max-width: 900px;
+    margin: 50px auto 70px auto;
+
+    .contentheader {
+        padding: 10px 50px 50px 0px;
+
+        h1 {
+            font-family: $subtitleFont;
+            font-size: 42px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+    }
+
+    form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        background-color: $primaryColor;
+        padding: 10px 10px;
+        justify-content: center;
+        align-items: center;
+
+        .name {
+            margin: 30px 20px;
+
+            input {
+                font-size: 18px;
+                padding: 5px 10px;
+                width: 90%;
+            }
+        }
+
+        .email {
+
+            margin: 30px 20px;
+            grid-column: span 2;
+
+            input {
+                font-size: 18px;
+                padding: 5px 10px;
+                width: 90%;
+            }
+
+        }
+
+        .contactReason {
+            margin: 0px 20px;
+            grid-column: span 2;
+            width: 100%;
+
+            h4 {
+                font-size: 20px;
+                font-family: $subtitleFont;
+            }
+
+            label {
+                font-size: 18px;
+
+                input {
+                    margin-bottom: 20px;
+
+                }
+            }
+        }
+
+        .comments {
+            margin: 30px 20px;
+            grid-column: span 2;
+
+            textarea {
+                width: 90%;
+            }
+        }
+
+        .contactButtons {
+            margin: 30px auto;
+            grid-column: span 2;
+
+            input {
+                margin: 0px 10px;
+                border: none;
+                @include buttonStyle();
+            }
+        }
+
+        .submissionMessage {
+            margin: 5px auto;
+            grid-column: span 2;
+            font-size: 20px;
+
+            p {
+                background-color: beige;
+                padding: 8px;
+                border: 2px solid $secondaryColor;
+                text-align: center;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 700px) {
+    #contactContent {
+
+
+        .first,
+        .last {
+
+            grid-column: span 2;
+
+            input {
+                font-size: 18px;
+                padding: 5px 10px;
+                width: 100%;
+            }
+
+        }
+
+        .contentheader {
+            padding: 10px 30px 50px 30px;
+
+            h1 {
+                font-family: $subtitleFont;
+                font-size: 42px;
+            }
+
+            p {
+                font-size: 20px;
+            }
+        }
+    }
+}
+
+//contact content end
+
+//admin login start
+.adminLogin {
+    margin: 200px auto;
+    max-width: 680px;
+
+    .messageTables {
+        background-color: beige;
+        padding: 5px;
+        text-align: center;
+        max-width: fit-content;
+        margin: 0px auto 20px auto;
+        border: 2px solid $secondaryColor;
+
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 30px;
+        margin: 0 0 10px 0;
+    }
+
+    form {
+        background-color: $primaryColor;
+        padding: 50px 50px 50px 50px;
+        display: flex;
+        flex-direction: column;
+
+        .username,
+        .password {
+            padding: 0px 0px 40px 0px;
+            margin: 0px auto;
+
+            input {
+
+                width: 300px;
+                padding: 5px 10px;
+                font-size: 18px;
+            }
+
+
+        }
+
+        .loginButton {
+            margin: 0px auto;
+
+            input {
+                margin: 0px 10px;
+                border: none;
+                @include buttonStyle();
+            }
+        }
+    }
+}
+
+//admin login end
+
+//insert books form start
+.adminNav {
+    display: flex;
+    background-color: #25324d;
+    align-items: center;
+    justify-content: center;
+
+    h1 {
+        font-size: 28px;
+        color: #fdfdfd;
+        padding-right: 50px;
+    }
+
+    .adminLinks {
+        display: flex;
+
+        h3 {
+            padding: 0px 20px;
+
+            a {
+                color: #fdfdfd;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+.messageBookForm {
+    margin: 50px auto 0px auto;
+    text-align: center;
+    font-size: 30px;
+}
+
+.insertTabLinks {
+    max-width: 990px;
+    margin: 70px auto 0px auto;
+    padding: 10px;
+
+
+    .booksTab,
+    .authorsTab {
+        padding: 10px 20px 20px 20px;
+        background-color: $primaryColor;
+        color: #000000;
+        font-size: 22px;
+    }
+}
+
+.insertForm {
+    background-color: $primaryColor;
+    max-width: 950px;
+    margin: 0px auto 100px auto;
+    padding: 20px 20px 20px 20px;
+
+
+    .formInsertLayout {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        row-gap: 1.5rem;
+        align-items: center;
+
+        label {
+            display: inline-block;
+            width: 125px;
+            flex-shrink: 0;
+            text-align: right;
+            padding-right: 10px;
+        }
+
+        .ISBN {
+            grid-column: 1 / span 2;
+        }
+
+        .title {
+            grid-column: 3/ span 4;
+        }
+
+
+
+        .price,
+        .genre,
+        .publish_date {
+            grid-column: span 2;
+        }
+
+        .summary {
+            grid-column: 1/ -1;
+
+            label {
+                vertical-align: top;
+            }
+
+            textarea {
+                vertical-align: top;
+                width: 600px;
+                height: 100px;
+            }
+        }
+
+        .season_favorite,
+        .book_of_the_week {
+            grid-column: span 3;
+        }
+
+        .author_ID,
+        .image_file_name {
+            grid-column: span 3;
+        }
+
+        .addBookBtn {
+            grid-column: 1 / span 6;
+            margin: 10px auto;
+            border: none;
+            @include buttonStyle();
+        }
+
+
+
+    }
+
+    .uploadImageForm {
+        display: flex;
+        flex-direction: column;
+        row-gap: 1.5rem;
+        align-items: center;
+        max-width: fit-content;
+        margin: 30px auto 10px;
+        padding: 20px;
+
+        background-color: beige;
+        border: 2px solid #25324d;
+
+        .chooseFile {
+            input[type='file']::file-selector-button {
+                border: none;
+                @include buttonStyle();
+            }
+        }
+
+        .uploadImageBtn {
+
+            input {
+                border: none;
+                @include buttonStyle();
+            }
+
+        }
+    }
+}
+
+@media only screen and (max-width: 1000px) {
+
+    .insertForm .formInsertLayout {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 1 rem;
+        // align-items: center;
+
+        label {
+            width: 110px;
+            box-sizing: border-box;
+        }
+
+        .ISBN,
+        .price,
+        .publish_date,
+        .season_favorite,
+        .author_ID {
+            grid-column: 1;
+        }
+
+        .title,
+        .genre {
+            grid-column: 2;
+        }
+
+        .summary {
+            grid-column: 1/ -1;
+
+            textarea {
+                width: 400px;
+                height: 100px;
+            }
+        }
+
+        .book_of_the_week,
+        .image_file_name {
+            grid-column: 2;
+
+            label {
+                width: 140px;
+                box-sizing: border-box;
+            }
+        }
+
+
+        .addBookBtn {
+            grid-column: 1/ span 2;
+            width: 200px;
+            margin: 10px auto;
+        }
+    }
+}
+
+
+@media only screen and (max-width: 650px) {
+    .adminNav {
+        flex-direction: column;
+        align-items: start;
+        padding-left: 20px;
+
+        h1 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .adminLinks {
+            flex-direction: column;
+
+            h3 {
+                padding: 0px;
+                margin: 5px;
+            }
+        }
+    }
+
+    .insertForm .formInsertLayout {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+
+        label {
+            width: 140px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+
+        .summary {
+            textarea {
+                width: 300px;
+                height: 100px;
+            }
+        }
+
+        .addBookBtn {
+            width: 200px;
+            margin: 10px auto;
+        }
+    }
+
+}
+
+@media only screen and (max-width: 370px) {
+    .insertForm .formInsertLayout {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+
+        label {
+            width: 140px;
+            box-sizing: border-box;
+            text-align: left;
+        }
+
+        .summary {
+            textarea {
+                width: 250px;
+                height: 100px;
+            }
+        }
+    }
+}
+
+//insert books form end
+
+//insert author form start
+
+    .authorForm {
+        padding: 0px 20px 20px 20px;
+        
+        .formLayout {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            row-gap: 1.5rem;
+            align-items: center;
+
+            label {
+                display: inline-block;
+                width: 100px;
+                flex-shrink: 0;
+                text-align: right;
+                padding-right: 10px;
+            }
+
+            .author_name {
+                grid-column: 1;
+            }
+
+            .biography {
+                grid-column: 2/span 3;
+
+                label {
+                    // vertical-align: top;    
+                }
+
+                textarea {
+                    vertical-align: middle;
+                    width: 300px;
+                    height: 100px;
+                    margin-top: 60px;
+                }
+            }
+
+            .addAuthorBtn {
+                grid-column: 1 / span 3;
+                margin: 10px auto;
+                border: none;
+                @include buttonStyle();
+            }
+        }
+    }
+
+
+@media only screen and (max-width: 900px) {
+
+    .authorForm {
+        .formLayout {
+            display: flex;
+            flex-direction: column;
+            row-gap: 1.5rem;
+            align-items: start;
+
+            label {
+                display: inline-block;
+                width: 100px;
+                flex-shrink: 0;
+                text-align: right;
+                padding-right: 10px;
+            }
+
+            .author_name {
+                grid-column: 1/span 3;
+                ;
+            }
+
+            .biography {
+                grid-column: 1/span 3;
+
+                label {
+                    vertical-align: center;
+                }
+
+                textarea {
+                    vertical-align: middle;
+                    width: 400px;
+                    height: 100px;
+                    margin-top: 0px;
+                }
+            }
+
+            .addAuthorBtn {
+                grid-column: 1 / span 3;
+                margin: 10px auto;
+                border: none;
+                @include buttonStyle();
+            }
+        }
+
+    }
+
+}
+
+@media only screen and (max-width: 700px) {
+
+    .authorForm {
+        .formLayout {
+            display: flex;
+            flex-direction: column;
+            row-gap: 1.5rem;
+            align-items: start;
+
+            label {
+                display: inline-block;
+                width: 100px;
+                flex-shrink: 0;
+                text-align: left;
+                padding-right: 10px;
+            }
+
+            .author_name {
+                grid-column: 1/span 3;
+                ;
+            }
+
+            .biography {
+                grid-column: 1/span 3;
+
+                label {
+                    vertical-align: center;
+                }
+
+                textarea {
+                    vertical-align: middle;
+                    width: 300px;
+                    height: 100px;
+                    margin-top: 0px;
+                }
+            }
+
+            .addAuthorBtn {
+                grid-column: 1 / span 3;
+                margin: 10px auto;
+                border: none;
+                @include buttonStyle();
+            }
+        }
+
+    }
+
+}
+
+//insert author form end
+//Confirmation insert books start
+
+.confirmationstmt {
+    background-color: $primaryColor;
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 30px;
+    border: 2px solid $secondaryColor;
+
+    h4,
+    h3 {
+        text-align: center;
+        margin-bottom: 5px;
+    }
+
+    .btn {
+        text-align: center;
+        margin-top: 30px;
+
+        a {
+
+            border: none;
+            @include buttonStyle();
+
+        }
+    }
+}
+
+//confirmation insert books end
+
+//view tables start
+@mixin mobileLabelStyle {
+    display: inline-block;
+    width: 120px;
+    font-weight: 600;
+}
+
+.tableContainer {
+    overflow: auto;
+    background-color: beige;
+    margin: auto;
+}
+
+.viewTabLinksAuthors {
+    max-width: 1600px;
+    margin: 100px auto 0px auto;
+    padding: 10px;
+
+
+    .booksTab,
+    .authorsTab {
+        padding: 10px 20px 20px 20px;
+        background-color: $primaryColor;
+        color: #000000;
+        font-size: 22px;
+    }
+}
+
+.viewTabLinksBooks {
+    max-width: 100%;
+    margin: 100px auto 0px auto;
+    padding: 10px;
+
+
+    .booksTab,
+    .authorsTab {
+        padding: 10px 20px 20px 20px;
+        background-color: $primaryColor;
+        color: #000000;
+        font-size: 22px;
+    }
+}
+
+.viewAuthorTable {
+    background-color: $primaryColor;
+    max-width: 1600px;
+    margin: 0px auto 100px auto;
+    padding: 20px 20px 20px 20px;
+
+    .messageTables {
+        background-color: beige;
+        padding: 5px;
+        text-align: center;
+        max-width: fit-content;
+        margin: 20px auto;
+        border: 2px solid $secondaryColor;
+    }
+
+    .biography {
+        max-height: 150px;
+        overflow: auto;
+        font-size: 15px;
+        padding: 2px;
+    }
+
+    table {
+        border-collapse: separate;
+        border-spacing: 0;
+        border: 2px solid #25324d;
+        table-layout: fixed;
+        width: 100%;
+    }
+
+    thead {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 1;
+    }
+
+    tbody td,
+    th {
+        //   position: sticky;
+        //   inset-inline-start: 0;
+        background: beige;
+        padding: 10px;
+        border: 1px solid #25324d;
+
+    }
+
+    .actions {
+        display: flex;
+        flex-direction: column;
+        row-gap: 0.75rem;
+        align-items: center;
+        justify-content: center;
+
+        .updateBtn {
+            border: none;
+            @include buttonStyle();
+        }
+
+        .deleteBtn {
+            border: none;
+            @include buttonStyle();
+        }
+    }
+
+    @media only screen and (max-width: 1000px) {
+        table {
+            table-layout: auto;
+        }
+    }
+
+
+    @media only screen and (max-width: 750px) {
+
+        table,
+        thead,
+        tbody,
+        tr,
+        th,
+        td {
+            display: block;
+        }
+
+        thead {
+            display: none
+        }
+
+        tr {
+            margin-block-end: 1.5rem;
+            border: 2px solid #25324d;
+        }
+
+        tbody td {
+            // position: sticky;
+            // inset-block-start: 0;
+            z-index: 2;
+            background-color: beige;
+            padding: 7px;
+            border: 1px solid #25324d;
+        }
+
+        .actions {
+            flex-direction: row;
+            gap: 0.75rem;
+        }
+
+        .authorTable {
+            border: none;
+            --label-1: "Author_ID";
+            --label-2: "Authors Name";
+            --label-3: "Biography";
+            --label-4: "date_inserted";
+            --label-5: "date_updated";
+        }
+
+
+        td:nth-child(1)::before {
+            content: var(--label-1) ": ";
+            display: inline-block;
+            width: 120px;
+            font-weight: 600;
+        }
+
+        td:nth-child(2)::before {
+            content: var(--label-2) ": ";
+            display: inline-block;
+            width: 120px;
+            font-weight: 600;
+        }
+
+        td:nth-child(3)::before {
+            content: var(--label-3) ": ";
+            display: inline-block;
+            width: 120px;
+            font-weight: 600;
+        }
+
+        td:nth-child(4)::before {
+            content: var(--label-4) ": ";
+            display: inline-block;
+            width: 120px;
+            font-weight: 600;
+        }
+
+        td:nth-child(5)::before {
+            content: var(--label-5) ": ";
+            display: inline-block;
+            width: 120px;
+            font-weight: 600;
+        }
+
+        .actions {
+            display: flex;
+            justify-content: center;
+
+            .actionBtn {
+                padding: 0px 10px;
+            }
+        }
+    }
+
+}
+
+.viewBooksTable {
+    background-color: $primaryColor;
+    max-width: 100%;
+    margin: 0px auto 100px auto;
+    padding: 20px 20px 20px 20px;
+    overflow: auto;
+
+    .messageTables {
+        background-color: beige;
+        padding: 5px;
+        text-align: center;
+        max-width: fit-content;
+        margin: 20px auto;
+        border: 2px solid $secondaryColor;
+    }
+
+    .Summary {
+        max-height: 150px;
+        overflow: auto;
+        font-size: 15px;
+        padding: 2px;
+        min-width: 200px;
+    }
+
+    table {
+        border-collapse: separate;
+        border-spacing: 0;
+        border: 2px solid #25324d;
+        table-layout: auto;
+        width: 100%;
+
+    }
+
+    thead {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 1;
+    }
+
+    tbody td,
+    th {
+        //   position: sticky;
+        //   inset-inline-start: 0;
+        background: beige;
+        padding: 10px;
+        border: 1px solid #25324d;
+
+    }
+
+    .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        align-items: center;
+        justify-content: center;
+
+        .updateBtn {
+            border: none;
+            @include buttonStyle();
+        }
+
+        .deleteBtn {
+            border: none;
+            @include buttonStyle();
+        }
+    }
+
+
+    @media only screen and (max-width: 1000px) {
+        table {
+            table-layout: auto;
+        }
+    }
+
+
+    @media only screen and (max-width: 750px) {
+
+        table,
+        thead,
+        tbody,
+        tr,
+        th,
+        td {
+            display: block;
+        }
+
+        thead {
+            display: none
+        }
+
+        tr {
+            margin-block-end: 1.5rem;
+            border: 2px solid #25324d;
+        }
+
+        tbody td {
+            // position: sticky;
+            // inset-block-start: 0;
+            z-index: 2;
+            background-color: beige;
+            padding: 7px;
+            border: 1px solid #25324d;
+        }
+
+        .booksTable {
+            border: none;
+            --label-1: "ISBN";
+            --label-2: "Title";
+            --label-3: "Price";
+            --label-4: "Genre";
+            --label-5: "Publish_Date";
+            --label-6: "Summary";
+            --label-7: "Author_ID";
+            --label-8: "Season_Favorite";
+            --label-9: "Book_of_the_Week";
+            --label-10: "Image_File_Name";
+            --label-11: "date_inserted";
+            --label-12: "date_updated";
+        }
+
+
+        td:nth-child(1)::before {
+            content: var(--label-1) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(2)::before {
+            content: var(--label-2) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(3)::before {
+            content: var(--label-3) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(4)::before {
+            content: var(--label-4) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(5)::before {
+            content: var(--label-5) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(6)::before {
+            content: var(--label-6) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(7)::before {
+            content: var(--label-7) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(8)::before {
+            content: var(--label-8) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(9)::before {
+            content: var(--label-9) ": ";
+            @include mobileLabelStyle();
+            width: 145px;
+        }
+
+        td:nth-child(10)::before {
+            content: var(--label-10) ": ";
+            @include mobileLabelStyle();
+            width: 140px;
+        }
+
+        td:nth-child(11)::before {
+            content: var(--label-11) ": ";
+            @include mobileLabelStyle();
+        }
+
+        td:nth-child(12)::before {
+            content: var(--label-12) ": ";
+            @include mobileLabelStyle();
+        }
+
+
+        .actions {
+            flex-direction: row;
+            gap: 0.75rem;
+        }
+    }
+}
+
+
+//view tables end
+
+//footer start
+footer {
+    background-color: $primaryColor;
+    padding: 10px 20px 10px 20px;
+
+    div {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+        .logo img[alt="logo book"] {
+            height: 80px;
+        }
+
+        .logoWords {
+            padding-top: 5px;
+            display: block;
+            line-height: 0px;
+            font-size: 20px;
+
+            p {
+                font-family: $headerFont;
+            }
+        }
+
+        .footerlinks {
+            display: flex;
+            flex-direction: column;
+
+            h3 {
+                margin: 20px 20px 0px 20px;
+
+                a {
+                    font-size: 18px;
+                    font-family: $subtitleFont;
+
+                    color: black;
+                    text-decoration: none;
+                }
+            }
+        }
+
+        .socialMedia img {
+            padding: 0px 20px;
+        }
+
+    }
+
+
+}
+
+@media only screen and (max-width: 750px) {
+    footer {
+
+        div {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+
+            .logo {
+                display: flex;
+                flex-direction: row;
+
+                img[alt="logo book"] {
+                    height: 80px;
+                }
+
+                .logoWords {
+                    padding-top: 5px;
+                    display: block;
+                    line-height: 0px;
+                    font-size: 20px;
+
+                    p {
+                        font-family: $headerFont;
+                    }
+                }
+            }
+
+            .footerlinks div {
+                display: flex;
+                flex-direction: row;
+
+                h3 {
+                    margin: 20px 20px 0px 20px;
+
+                    a {
+                        font-size: 18px;
+                        font-family: $subtitleFont;
+
+                        color: black;
+                        text-decoration: none;
+                    }
+                }
+            }
+
+            .socialMedia {
+                display: flex;
+                flex-direction: row;
+
+                img {
+                    padding: 0px 20px;
+                }
+            }
+
+        }
+
+
+    }
+}
+
+//footer end
