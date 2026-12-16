@@ -10,10 +10,10 @@ $book = new book($conn);
 $success = $book->deleteBook($id);
 
 if($success) {
-    $message = "Event Deleted Successfully";
+    $message = "Book Deleted Successfully";
     header("Location: viewBooksTable.php?message=$message");
 } else {
-    $message = "Event Deleted Unsuccessfully";
+    $message = "Book Deleted Unsuccessfully";
     header("Location: viewBooksTable.php?message=$message");
 }
 

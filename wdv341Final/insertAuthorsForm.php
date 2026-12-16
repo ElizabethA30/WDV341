@@ -91,7 +91,7 @@
 
         <div style="display:none;">
             <label for="">Website</label>
-            <input type="text" name="website" id="website">
+            <input type="text" name="website" id="website" value="">
         </div>
 
         <button type="submit" class="addAuthorBtn"> Add to Authors Table</button>

@@ -79,7 +79,7 @@ $honeypot =  trim($_POST["website"] ?? "");
 
 
 if ($honeypot !== "") {
-    echo "<div class='confirmationstmt'> <h3>Something went wrong.</h3> <h4>Please try again</h4></div>";
+    echo "<div class='confirmationstmt'> <h3>Something went wrong.</h3> <h4>Please try again</h4><div class='btn'> <a href='insertBooksForm.php'>Return to Form</a> </div></div>";
 
     exit;
 }
@@ -95,11 +95,11 @@ unset($_SESSION["token"]);
 $_SESSION["token"] = bin2hex(random_bytes(32));
 
 if(empty($errors)){
-    echo "<div class='confirmationstmt'> <h3>The event has been successfully added to the database! </h3>
+    echo "<div class='confirmationstmt'> <h3>The book has been successfully added to the database! </h3>
     <div class='btn'> <a href='insertBooksForm.php'>Return to Form</a> </div>
     </div>";
 }else{
-    echo "<div class='confirmationstmt'> <h3>The event wasn't added to the database. </h3> <h4>Please fix the following errors:</h4> <ul>";
+    echo "<div class='confirmationstmt'> <h3>The book wasn't added to the database. </h3> <h4>Please fix the following errors:</h4> <ul>";
 
     foreach ($errors as $error) {
         

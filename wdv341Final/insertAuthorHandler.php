@@ -72,10 +72,10 @@ $honeypot =  trim($_POST["website"] ?? "");
 
 
 if ($honeypot !== "") {
-    echo "<div class='confirmationstmt'> <h3>Something went wrong.</h3> <h4>Please try again</h4></div>";
+    echo "<div class='confirmationstmt'> <h3>Something went wrong.</h3> <h4>Please try again</h4><div class='btn'> <a href='insertBooksForm.php'>Return to Form</a> </div></div>";
 
     exit;
-} 
+}
 
 
 if (hash_equals($_SESSION["token"], $_POST["token"])){

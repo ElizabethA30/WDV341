@@ -13,6 +13,7 @@
         if(!$_SESSION['validUser']){
             header("Location: adminLogin.php?message=Please Login");
         }
+        
 
     
 ?>
@@ -135,7 +136,7 @@
 
         <div style="display:none;">
             <label for="">Website</label>
-            <input type="text" name="website" id="website">
+            <input type="text" name="website" id="website"  value="">
         </div>
 
         <button class="addBookBtn" type="submit"> Add to the Books Table</button>
@@ -154,7 +155,7 @@
         </div>
         <div style="display:none;">
             <label for="">Website</label>
-            <input type="text" name="website" id="website">
+            <input type="text" name="website" id="website" value="">
         </div>
 
     </form>

@@ -10,10 +10,10 @@ $author = new author($conn);
 $success = $author->deleteAuthor($id);
 
 if($success) {
-    $message = "Event Deleted Successfully";
+    $message = "Author Deleted Successfully";
     header("Location: viewAuthorsTable.php?message=$message");
 } else {
-    $message = "Event Deleted Unsuccessfully";
+    $message = "Author Deleted Unsuccessfully";
     header("Location: viewAuthorsTable.php?message=$message");
 }
 
