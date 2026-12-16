@@ -408,16 +408,12 @@ header {
         align-content: center;
 
         .readMoreBtn {
-            button {
                 font-family: $subtitleFont;
                 font-size: 15px;
                 font-weight: 700;
-                // margin-top: 10px;
-                padding: 10px 0px;
-                background-color: beige;
+                padding-top: 10px;
                 color: $secondaryColor;
-                border: none;
-            }
+            
         }
 
     }

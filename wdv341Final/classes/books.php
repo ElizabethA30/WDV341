@@ -200,24 +200,72 @@ class book
             }   
     }
 
+    public function getBookToUpdate ($ISBN) {
+
+    try {
+        $sql = "SELECT * 
+                FROM books
+                WHERE ISBN = :ISBN";
+        $stmt = $this->conn->prepare($sql);
+        $stmt->bindParam(':ISBN', $ISBN);
+        $stmt->execute();
+
+        if($stmt->rowCount() == 0){
+            $message = "Book not found";
+            return $message; 
+        }
+        $bookRecord = $stmt->fetch(PDO::FETCH_ASSOC);
+
+        return $bookRecord;
+    } catch (Exception $e){
+        $message = "Unable to Update";
+        header("Location: selectEvents.php?message=$message");
+    }
+
+    }
 //     // Update an existing event
-//     public function updateEvent($id, $eventName, $description, $eventDate)
-//     {
-//         $sql = "UPDATE wdv341_events
-//                 SET name = :name,
-//                     description = :description,
-//                     event_date = :event_date
-//                 WHERE id = :id";
+    public function updateBook($ISBN, $title, $price, $genre, $publish_date, $summary, $season_favorite, $book_of_the_week, $author_ID, $image_file_name)
+    {   
+        date_default_timezone_set('America/Chicago');
+        $date_updated = date("Y-m-d H:i:s");
+                try{
+                $sql = "UPDATE books
+                        SET 
+                            title = :title,
+                            price = :price,
+                            genre = :genre,
+                            publish_date = :publish_date,
+                            summary = :summary,
+                            season_favorite = :season_favorite,
+                            book_of_the_week = :book_of_the_week,
+                            author_ID = :author_ID,
+                            image_file_name = :image_file_name,
+                            date_updated = :date_updated
 
-//         $stmt = $this->pdo->prepare($sql);
+                        WHERE ISBN = :ISBN";
 
-//         return $stmt->execute([
-//             ':id' => $id,
-//             ':name' => $eventName,
-//             ':description' => $description,
-//             ':event_date' => $eventDate
-//         ]);
-//     }
+                    $stmt = $this->conn->prepare($sql);
+
+                    $stmt->bindParam(":ISBN", $ISBN);
+                    $stmt->bindParam(":title", $title);
+                    $stmt->bindParam(":price", $price);
+                    $stmt->bindParam(":genre", $genre);
+                    $stmt->bindParam(":publish_date", $publish_date);
+                    $stmt->bindParam(":summary", $summary);
+                    $stmt->bindParam(":season_favorite", $season_favorite);
+                    $stmt->bindParam(":book_of_the_week", $book_of_the_week);
+                    $stmt->bindParam(":author_ID", $author_ID);
+                    $stmt->bindParam(":image_file_name", $image_file_name);
+                    $stmt->bindParam(":date_updated", $date_updated);
+
+                    $stmt->execute();
+                    return true;
+                    }catch (Exception $e) {
+                        error_log("Failed to update book: " . $e->getMessage());
+                        return false;
+                    };
+        
+    }
 
 //     public function deleteAuthor($id)
     public function deleteBook($id){

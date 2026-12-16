@@ -162,7 +162,7 @@
 
 
             echo "<td > <div class='actions'>
-            <a class='actionBtn updateBtn' href= '#'>Update</a> 
+            <a class='actionBtn updateBtn' href= 'updateBook.php?ISBN=" . $bookRecord["ISBN"] . " '>Update</a> 
             <a class='actionBtn deleteBtn' href= '#' data-id=" . $bookRecord["ISBN"] . ">Delete</a></div></td>";
 
             // <a class='actionBtn' href='deleteEvent.php?id=" . $row["id"] ."'>Delete</a></div>";

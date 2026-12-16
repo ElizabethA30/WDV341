@@ -74,24 +74,58 @@ class author
         }
     }
 
-//     // Update an existing event
-//     public function updateEvent($id, $eventName, $description, $eventDate)
-//     {
-//         $sql = "UPDATE wdv341_events
-//                 SET name = :name,
-//                     description = :description,
-//                     event_date = :event_date
-//                 WHERE id = :id";
+    public function getAuthorToUpdate ($Author_ID) {
 
-//         $stmt = $this->pdo->prepare($sql);
+    try {
+        $sql = "SELECT * 
+                FROM authors
+                WHERE Author_ID = :Author_ID";
+        $stmt = $this->conn->prepare($sql);
+        $stmt->bindParam(':Author_ID', $Author_ID);
+        $stmt->execute();
 
-//         return $stmt->execute([
-//             ':id' => $id,
-//             ':name' => $eventName,
-//             ':description' => $description,
-//             ':event_date' => $eventDate
-//         ]);
-//     }
+        if($stmt->rowCount() == 0){
+            $message = "Author not found";
+            return $message; 
+        }
+        $authorRecord = $stmt->fetch(PDO::FETCH_ASSOC);
+
+        return $authorRecord;
+    } catch (Exception $e){
+        $message = "Unable to Update";
+        header("Location: selectEvents.php?message=$message");
+    }
+
+    }
+
+public function updateAuthor($Author_ID, $name, $biography)
+    {   
+        date_default_timezone_set('America/Chicago');
+        $date_updated = date("Y-m-d H:i:s");
+                try{
+                $sql = "UPDATE authors
+                        SET 
+                            Name = :Name,
+                            Biography = :Biography,
+                            date_updated = :date_updated
+
+                        WHERE Author_ID = :Author_ID";
+
+                    $stmt = $this->conn->prepare($sql);
+
+                    $stmt->bindParam(":Author_ID", $Author_ID);
+                    $stmt->bindParam(":Name", $name);
+                    $stmt->bindParam(":Biography", $biography);
+                    $stmt->bindParam(":date_updated", $date_updated);
+
+                    $stmt->execute();
+                    return true;
+                    }catch (Exception $e) {
+                        error_log("Failed to update author: " . $e->getMessage());
+                        return false;
+                    };
+        
+    }
 
     // Delete an event
     public function deleteAuthor($id)

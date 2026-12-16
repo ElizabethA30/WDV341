@@ -48,9 +48,6 @@
 
 
         <?php
-    // $sql = "SELECT * FROM books";
-    // $stmt = $conn->prepare($sql);
-    // $stmt->execute();
 
     $book = new book($conn);
 
@@ -83,29 +80,36 @@
 
                 echo "<div class='genre'>" . htmlspecialchars($bookRecord["Genre"]) . "</div>";
 
-                // echo "<div class='publish_date'>Published: " . date("m/Y", strtotime($row["Publish_Date"])) . "</div>";
-
             echo "</div>";
 
                 
         
 echo "<div class='summarySection'>";
-        
 
-            echo "<div class='summary'>" . htmlspecialchars($bookRecord["Summary"]) . "
+            $fullSummary = htmlspecialchars($bookRecord["Summary"]);
             
-             </div> <div class='readMoreBtn'><button>Read More</button></div></div></div>";
+            $preview = mb_strimwidth($fullSummary, 0, 378);
 
-            
+            echo "<div class='summary'>" . $preview . "...</div> 
+
+             <span class='more-text' style='display: none;'>" . nl2br(mb_substr($fullSummary, 378)) . "</span> 
+             
+             <a class='readMoreBtn' onclick='toggleText(this)'>Read More</a></div></div>";
+   
         }
+          
     }
 
         ?>
         
-
-
-
-<!-- test area -->
+    <script>
+        function toggleText(btn) {
+            const moreText = btn.previousElementSibling;
+            const isHidden = moreText.style.display === 'none';
+            moreText.style.display = isHidden ? 'inline' : 'none';
+            btn.textContent = isHidden ? 'Read Less' : 'Read More';
+        }
+    </script>
 
 
 

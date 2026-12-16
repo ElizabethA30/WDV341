@@ -73,6 +73,9 @@
 
 <div class="insertForm authorForm">    
     <form class="formLayout" action="insertAuthorHandler.php" method="post">
+        <div class="Author_ID" >
+            <input type="hidden" name="Author_ID">
+        </div>
         <div class="author_name">
             <label>Author Name: </label>
             <input type="text" name="name">
